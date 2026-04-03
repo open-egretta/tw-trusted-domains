@@ -1,0 +1,23 @@
+{
+  "category": "convenience_store",
+  "label": "便利商店",
+  "wildcard": false,
+  "domains": [
+    {
+      "domain": "7-11.com.tw",
+      "note": "7-ELEVEN"
+    },
+    {
+      "domain": "family.com.tw",
+      "note": "全家"
+    },
+    {
+      "domain": "hilife.com.tw",
+      "note": "萊爾富"
+    },
+    {
+      "domain": "okmart.com.tw",
+      "note": "OK"
+    }
+  ]
+}

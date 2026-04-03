@@ -1,0 +1,18 @@
+{
+  "category": "edu",
+  "label": "教育機構",
+  "wildcard": true,
+  "domains": [
+    {
+      "domain": "edu.tw",
+      "wildcard": true,
+      "note": "全國各級學校及教育機構"
+    },
+    {
+      "domain": "edu.taipei",
+      "wildcard": true,
+      "note": "依臺北市政府網域名稱管理要點",
+      "source": "https://www.laws.taipei.gov.tw/law/LawSearch/LawArticleContent/FL101784"
+    }
+  ]
+}

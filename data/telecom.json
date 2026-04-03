@@ -1,0 +1,19 @@
+{
+  "category": "telecom",
+  "label": "電信業者",
+  "wildcard": false,
+  "domains": [
+    {
+      "domain": "cht.com.tw",
+      "note": "中華電信"
+    },
+    {
+      "domain": "fetnet.net",
+      "note": "遠傳電信"
+    },
+    {
+      "domain": "taiwanmobile.com",
+      "note": "台灣大哥大"
+    }
+  ]
+}

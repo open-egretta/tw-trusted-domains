@@ -1,0 +1,27 @@
+{
+  "category": "ecommerce",
+  "label": "電商平台",
+  "wildcard": false,
+  "domains": [
+    {
+      "domain": "shopee.tw",
+      "note": "蝦皮購物"
+    },
+    {
+      "domain": "momoshop.com.tw",
+      "note": "momo購物網"
+    },
+    {
+      "domain": "pchome.com.tw",
+      "note": "PChome集團(含24h購物)"
+    },
+    {
+      "domain": "ruten.com.tw",
+      "note": "露天拍賣"
+    },
+    {
+      "domain": "buy.yahoo.com",
+      "note": "Yahoo奇摩購物中心"
+    }
+  ]
+}

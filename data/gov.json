@@ -1,0 +1,17 @@
+{
+  "category": "gov",
+  "label": "政府機關",
+  "wildcard": true,
+  "domains": [
+    {
+      "domain": "gov.tw",
+      "note": "中央及地方政府機關"
+    },
+    {
+      "domain": "gov.taipei",
+      "wildcard": true,
+      "note": "依臺北市政府網域名稱管理要點",
+      "source": "https://www.laws.taipei.gov.tw/law/LawSearch/LawArticleContent/FL101784"
+    }
+  ]
+}
