@@ -4,9 +4,11 @@
 
 # --- 政府機關 (GOV) ---
 *.gov.tw
+*.gov.taipei
 
 # --- 教育機構 (EDU) ---
 *.edu.tw
+*.edu.taipei
 
 # --- 電信業者 (TELECOM) ---
 cht.com.tw
@@ -19,3 +21,9 @@ momoshop.com.tw
 pchome.com.tw
 ruten.com.tw
 buy.yahoo.com
+
+# --- 便利商店 (CONVENIENCE_STORE) ---
+7-11.com.tw
+family.com.tw
+hilife.com.tw
+okmart.com.tw
